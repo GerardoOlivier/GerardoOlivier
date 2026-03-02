@@ -32,7 +32,6 @@ Me interesa especialmente:
 
 ### Bases de datos
 - PostgreSQL
-- MySQL
 
 ### Frontend (básico)
 - Angular
